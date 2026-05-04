@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.claude/
+backgrounds/
+music/
+output/
+temp/
+*.mp4
+*.mp3
+*.wav
